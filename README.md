@@ -139,7 +139,7 @@ python llava/eval/load_and_merge_model.py \
 ## Inference
 After training each stage, you can run below script to get answer of model by replace arguments properly. At Stage the model trained using LoRA (Finetune, Stage 2, Stage 4), set <model_path> to ```"model-lora"```, else set to ```None```.
 ```bash
-python llava/eval/inference_spatial_enhanced_region.py \
+python llava/eval/eval_spatial_enhanced_region.py \
     --model_base <model_base> \
     --model_path <model_path> \
     --model_name <model_name> \
